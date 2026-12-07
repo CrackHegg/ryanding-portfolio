@@ -16,9 +16,9 @@
     --glass-bg-strong: rgba(255, 255, 255, 0.72);
     --glass-border: rgba(255, 255, 255, 0.78);
     --glass-inner-border: rgba(148, 163, 184, 0.22);
-    --glass-shadow: 0 22px 70px rgba(15, 23, 42, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
-    --glass-radius: 24px;
-    --glass-radius-sm: 16px;
+    --glass-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    --glass-radius: 8px;
+    --glass-radius-sm: 8px;
     --accent-hero: #2563eb;
     --accent-experience: #7c3aed;
     --accent-projects: #0f766e;
@@ -45,7 +45,7 @@
     --font-weight-black: 900;
 
     /* Spacing */
-    --section-margin: 96px;
+    --section-margin: 56px;
     --section-padding: 10%;
     --card-padding: 30px;
     --card-border-radius: var(--glass-radius);
