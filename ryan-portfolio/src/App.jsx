@@ -34,7 +34,7 @@ const projects = [
 ]
 
 const experience = [
-  ['Starting Feb 2027', 'General Motors', 'Incoming full-time Software Engineer', 'Simulation Eval team, Autonomous Vehicles division · Sunnyvale, CA'],
+  ['Starting Feb 2027', 'General Motors', 'Incoming full-time Software Engineer', 'Simulation Eval team, Autonomous Vehicles · Sunnyvale, CA'],
   ['May–Aug 2026', 'Cruise', 'AI/ML Software Engineer Intern', 'Built simulation coverage tooling for 6,000+ scenes, diagnosed 100+ simulated collisions, and supported VLM evaluation across 6+ driving behaviors.'],
   ['May 2024–Present', 'CMU Robotics Institute', 'Research Assistant', 'Built multi-camera perception and occlusion-aware tracking at the Reliable Autonomous Systems Lab.'],
   ['Jan 2025–Present', 'CMU School of Computer Science', 'Teaching Assistant', 'Led recitations for 100+ students in Concepts in AI and supported Autonomous Agents.'],
